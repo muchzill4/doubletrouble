@@ -74,7 +74,7 @@ local theme = lush(function(injected_functions)
     Removed { fg = c.red },
     DiffAdd { bg = c.bg_green }, -- Diff mode: Added line |diff.txt|
     DiffChange { bg = c.bg_brown }, -- Diff mode: Changed line |diff.txt|
-    DiffText { bg = c.bg_brown.li(7), gui = "bold" }, -- Changed text within a changed line |diff.txt|
+    DiffText { bg = c.bg_brown.li(9), gui = "bold" }, -- Changed text within a changed line |diff.txt|
     DiffDelete { bg = c.bg_red, fg = c.red }, -- Diff mode: Deleted line |diff.txt|
     EndOfBuffer { fg = c.bg_white }, -- Filler lines (~) after the end of the buffer. By default, this is highlighted like |hl-NonText|.
     -- TermCursor   { }, -- Cursor in a focused terminal
