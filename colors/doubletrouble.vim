@@ -28,7 +28,7 @@ highlight DiagnosticWarn guifg=#E6A64C guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiffAdd guifg=NONE guibg=#242E28 guisp=NONE blend=NONE gui=NONE
 highlight DiffChange guifg=NONE guibg=#2B2722 guisp=NONE blend=NONE gui=NONE
 highlight DiffDelete guifg=#E25A6A guibg=#2F2324 guisp=NONE blend=NONE gui=NONE
-highlight DiffText guifg=NONE guibg=#50493F guisp=NONE blend=NONE gui=NONE
+highlight DiffText guifg=NONE guibg=#3C372F guisp=NONE blend=NONE gui=bold
 highlight Directory guifg=#74AAE7 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight EndOfBuffer guifg=#363963 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link VertSplit EndOfBuffer
