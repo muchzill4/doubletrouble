@@ -283,6 +283,11 @@ local theme = lush(function(injected_functions)
     -- sym"@debug"             { }, -- Debug
     -- sym"@tag"               { }, -- Tag
 
+    -- lewis6991/gitsigns.nvim: reserve accent colors for word diffs.
+    GitSignsAddInline { DiffAdd, gui = "bold" },
+    GitSignsChangeInline { DiffChange, gui = "bold" },
+    GitSignsDeleteInline { DiffDelete, gui = "bold" },
+
     -- nvim-treesitter/nvim-treesitter-context
     TreesitterContextLineNumber { Identifier },
     TreesitterContext { ColorColumn },

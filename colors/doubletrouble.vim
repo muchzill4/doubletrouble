@@ -49,6 +49,9 @@ highlight FzfLuaCursor guifg=#191929 guibg=#E6A64C guisp=NONE blend=NONE gui=bol
 highlight FzfLuaHeaderBind guifg=#D1AF9F guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link FzfLuaBufNr FzfLuaHeaderBind
 highlight! link FzfLuaTabMarker FzfLuaHeaderBind
+highlight GitSignsAddInline guifg=NONE guibg=#242E28 guisp=NONE blend=NONE gui=bold
+highlight GitSignsChangeInline guifg=NONE guibg=#352B1D guisp=NONE blend=NONE gui=bold
+highlight GitSignsDeleteInline guifg=#E25A6A guibg=#361C1F guisp=NONE blend=NONE gui=bold
 highlight Identifier guifg=#BB781B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link TreesitterContextLineNumber Identifier
 highlight IncSearch guifg=#191929 guibg=#E6A64C guisp=NONE blend=NONE gui=NONE

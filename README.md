@@ -25,6 +25,7 @@ local colors = require("doubletrouble.colors")
 
 - [nvim-treesitter/nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context)
 - [ibhagwan/fzf-lua](https://github.com/ibhagwan/fzf-lua)
+- [lewis6991/gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim) word-diff highlights
 
 ## extras
 
