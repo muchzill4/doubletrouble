@@ -21,7 +21,7 @@ c.bg_white = hsl(235, 30, 30)
 c.bg_red = hsl(353, 32, 16)
 c.bg_green = hsl(143, 12, 16)
 c.bg_yellow = hsl(35, 35, 22)
-c.bg_brown = hsl(35, 29, 16)
+c.bg_brown = hsl(35, 29, 13)
 c.bg_purple = hsl(299, 40, 22)
 
 return c

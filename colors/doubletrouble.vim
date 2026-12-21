@@ -26,9 +26,9 @@ highlight DiagnosticUnderlineInfo guifg=NONE guibg=NONE guisp=#9C9FC9 blend=NONE
 highlight DiagnosticUnderlineWarn guifg=NONE guibg=NONE guisp=#E6A64C blend=NONE gui=undercurl
 highlight DiagnosticWarn guifg=#E6A64C guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiffAdd guifg=NONE guibg=#242E28 guisp=NONE blend=NONE gui=NONE
-highlight DiffChange guifg=NONE guibg=#352B1D guisp=NONE blend=NONE gui=NONE
+highlight DiffChange guifg=NONE guibg=#2B2318 guisp=NONE blend=NONE gui=NONE
 highlight DiffDelete guifg=#E25A6A guibg=#361C1F guisp=NONE blend=NONE gui=NONE
-highlight DiffText guifg=NONE guibg=#4F402B guisp=NONE blend=NONE gui=bold
+highlight DiffText guifg=NONE guibg=#453826 guisp=NONE blend=NONE gui=bold
 highlight Directory guifg=#74AAE7 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight EndOfBuffer guifg=#363963 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link VertSplit EndOfBuffer
@@ -50,7 +50,7 @@ highlight FzfLuaHeaderBind guifg=#D1AF9F guibg=NONE guisp=NONE blend=NONE gui=NO
 highlight! link FzfLuaBufNr FzfLuaHeaderBind
 highlight! link FzfLuaTabMarker FzfLuaHeaderBind
 highlight GitSignsAddInline guifg=NONE guibg=#242E28 guisp=NONE blend=NONE gui=bold
-highlight GitSignsChangeInline guifg=NONE guibg=#352B1D guisp=NONE blend=NONE gui=bold
+highlight GitSignsChangeInline guifg=NONE guibg=#2B2318 guisp=NONE blend=NONE gui=bold
 highlight GitSignsDeleteInline guifg=#E25A6A guibg=#361C1F guisp=NONE blend=NONE gui=bold
 highlight Identifier guifg=#BB781B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link TreesitterContextLineNumber Identifier
