@@ -90,7 +90,7 @@ local theme = lush(function(injected_functions)
     -- Substitute   { }, -- |:substitute| replacement text highlighting
     LineNr { Folded }, -- Line number for ":number" and ":#" commands, and when 'number' or 'relativenumber' option is set.
     CursorLineNr { fg = c.green }, -- Like LineNr when 'cursorline' or 'relativenumber' is set for the cursor line.
-    MatchParen { fg = c.green, bg = c.black, gui = "bold" }, -- Character under the cursor or just before it, if it is a paired bracket, and its match. |pi_paren.txt|
+    MatchParen { fg = c.green, bg = c.bg_white, gui = "bold" }, -- Character under the cursor or just before it, if it is a paired bracket, and its match. |pi_paren.txt|
     ModeMsg { fg = c.bg, bg = c.purple, gui = "bold" }, -- 'showmode' message (e.g., "-- INSERT -- ")
     MsgArea {}, -- Area for messages and cmdline
     MsgSeparator {}, -- Separator for scrolled messages, `msgsep` flag of 'display'

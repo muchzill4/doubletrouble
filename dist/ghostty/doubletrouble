@@ -1,10 +1,10 @@
 cursor-color = #7FC79B
 cursor-text = #000000
 
-foreground = #B3B5CC
+foreground = #DADBE7
 background = #191929
 
-palette = 0=#565B8F
+palette = 0=#60659F
 palette = 1=#E25A6A
 palette = 2=#7FC79B
 palette = 3=#E6A64C
@@ -12,7 +12,7 @@ palette = 4=#74AAE7
 palette = 5=#E0A8E1
 palette = 6=#D1AF9F
 palette = 7=#9C9FC9
-palette = 8=#565B8F
+palette = 8=#60659F
 palette = 9=#E25A6A
 palette = 10=#7FC79B
 palette = 11=#E6A64C

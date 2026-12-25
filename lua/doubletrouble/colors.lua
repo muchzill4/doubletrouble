@@ -3,8 +3,8 @@ local hsl = lush.hsl
 
 local c = {
   bg = hsl(240, 25, 13),
-  fg = hsl(235, 20, 75),
-  black = hsl(235, 25, 45),
+  fg = hsl(235, 20, 88),
+  black = hsl(235, 25, 50),
   red = hsl(353, 70, 62),
   green = hsl(143, 39, 64),
   yellow = hsl(35, 75, 60),

@@ -4,7 +4,7 @@ if exists("syntax_on")
 endif
 let g:colors_name="doubletrouble"
 set background=dark
-highlight Normal guifg=#B3B5CC guibg=#191929 guisp=NONE blend=NONE gui=NONE
+highlight Normal guifg=#DADBE7 guibg=#191929 guisp=NONE blend=NONE gui=NONE
 highlight! link FzfLuaHeaderText Normal
 highlight Added guifg=#7FC79B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight Changed guifg=#BB781B guibg=NONE guisp=NONE blend=NONE gui=NONE
@@ -12,7 +12,7 @@ highlight Character guifg=#D1AF9F guibg=NONE guisp=NONE blend=NONE gui=italic
 highlight ColorColumn guifg=NONE guibg=#212236 guisp=NONE blend=NONE gui=NONE
 highlight! link TreesitterContext ColorColumn
 highlight Comment guifg=#74AAE7 guibg=NONE guisp=NONE blend=NONE gui=italic
-highlight Conceal guifg=#565B8F guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight Conceal guifg=#60659F guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight Constant guifg=#7FC79B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight CursorColumn guifg=NONE guibg=#151523 guisp=NONE blend=NONE gui=NONE
 highlight! link CursorLine CursorColumn
@@ -38,13 +38,13 @@ highlight! link WinSeparator EndOfBuffer
 highlight Error guifg=NONE guibg=#E25A6A guisp=NONE blend=NONE gui=NONE
 highlight ErrorMsg guifg=#191929 guibg=#E25A6A guisp=NONE blend=NONE gui=NONE
 highlight! link WarningMsg ErrorMsg
-highlight FloatBorder guifg=#565B8F guibg=#191929 guisp=NONE blend=NONE gui=NONE
-highlight Folded guifg=#565B8F guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight FloatBorder guifg=#60659F guibg=#191929 guisp=NONE blend=NONE gui=NONE
+highlight Folded guifg=#60659F guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link FoldColumn Folded
 highlight! link LineNr Folded
 highlight Function guifg=#E6A64C guibg=NONE guisp=NONE blend=NONE gui=NONE
-highlight FzfLuaBorder guifg=#565B8F guibg=NONE guisp=NONE blend=NONE gui=NONE
-highlight FzfLuaBufFlagCur guifg=#565B8F guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight FzfLuaBorder guifg=#60659F guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight FzfLuaBufFlagCur guifg=#60659F guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link FzfLuaBufFlagAlt FzfLuaBufFlagCur
 highlight FzfLuaBufName guifg=#74AAE7 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight FzfLuaCursor guifg=#191929 guibg=#E6A64C guisp=NONE blend=NONE gui=bold
@@ -62,13 +62,13 @@ highlight! link FzfLuaBufLineNr LineNr
 highlight LspReferenceRead guifg=NONE guibg=#30345A guisp=NONE blend=NONE gui=NONE
 highlight LspReferenceText guifg=NONE guibg=#30345A guisp=NONE blend=NONE gui=NONE
 highlight LspReferenceWrite guifg=NONE guibg=#30345A guisp=NONE blend=NONE gui=NONE
-highlight MatchParen guifg=#7FC79B guibg=#565B8F guisp=NONE blend=NONE gui=bold
+highlight MatchParen guifg=#7FC79B guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight ModeMsg guifg=#191929 guibg=#E0A8E1 guisp=NONE blend=NONE gui=bold
 highlight MoreMsg guifg=#7FC79B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link Question MoreMsg
 highlight MsgArea guifg=NONE guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight MsgSeparator guifg=NONE guibg=NONE guisp=NONE blend=NONE gui=NONE
-highlight NonText guifg=#454973 guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight NonText guifg=#4D5180 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight NormalFloat guifg=NONE guibg=#191929 guisp=NONE blend=NONE gui=NONE
 highlight Pmenu guifg=NONE guibg=#262840 guisp=NONE blend=NONE gui=NONE
 highlight! link StatusLineNC Pmenu
@@ -110,4 +110,4 @@ highlight User5 guifg=#E0A8E1 guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight User6 guifg=#D1AF9F guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight User7 guifg=#9C9FC9 guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight Visual guifg=NONE guibg=#4E224F guisp=NONE blend=NONE gui=NONE
-highlight @variable guifg=#B3B5CC guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight @variable guifg=#DADBE7 guibg=NONE guisp=NONE blend=NONE gui=NONE
