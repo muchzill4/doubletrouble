@@ -2,6 +2,6 @@ lint:
 	stylua .
 
 build:
-	nvim --headless -u minimal.vim -c 'lua require("doubletrouble.build").all()' -c 'q'
+	echo 'require("doubletrouble.build").all()' | nvim -u minimal.vim -l -
 
 pr-ready: lint build
