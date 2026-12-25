@@ -1,6 +1,6 @@
 # doubletrouble vim colorscheme
 
-![doubletrouble](../assets/nvim.png)
+![doubletrouble](../assets/promo.gif)
 
 ## install
 
@@ -36,3 +36,4 @@ local colors = require("doubletrouble.colors")
 - [fzf](dist/fzf/fzf.txt)
 - [ghostty](dist/ghostty/doubletrouble)
 - [tmux](dist/tmux/doubletrouble.conf)
+- [rex](dist/ghostty/doubletrouble) (ghostty format)
