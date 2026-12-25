@@ -114,6 +114,8 @@ local theme = lush(function(injected_functions)
     SpellRare { fg = c.dune, gui = "undercurl" }, -- Word that is recognized by the spellchecker as one that is hardly ever used. |spell| Combined with the highlighting used otherwise.
     StatusLine { bg = c.bg_white, gui = "bold" }, -- Status line of current window
     StatusLineNC { Pmenu }, -- Status lines of not-current windows. Note: If this is equal to "StatusLine" Vim will use "^^^" in the status line of the current window.
+    WinBar { StatusLine }, -- Window bar of current window
+    WinBarNC { StatusLineNC }, -- Window bar of not-current windows
     TabLine { StatusLineNC }, -- Tab pages line, not active tab page label
     TabLineFill { TabLine }, -- Tab pages line, where there are no labels
     TabLineSel { StatusLine }, -- Tab pages line, active tab page label
@@ -149,7 +151,7 @@ local theme = lush(function(injected_functions)
     -- Conditional    { }, --   if, then, else, endif, switch, etc.
     -- Repeat         { }, --   for, do, while, etc.
     -- Label          { }, --   case, default, etc.
-    -- Operator       { }, --   "sizeof", "+", "*", etc.
+    Operator { Statement }, --   "sizeof", "+", "*", etc.
     -- Keyword        { }, --   any other keyword
     -- Exception      { }, --   try, catch, throw
 
@@ -167,7 +169,7 @@ local theme = lush(function(injected_functions)
     Special { fg = c.white }, -- (*) Any special symbol
     -- SpecialChar    { }, --   Special character in a constant
     -- Tag            { }, --   You can use CTRL-] on this
-    -- Delimiter      { }, --   Character that needs attention
+    Delimiter { Statement }, --   Character that needs attention
     -- SpecialComment { }, --   Special things inside a comment (e.g. '\n')
     -- Debug          { }, --   Debugging statements
 
@@ -195,6 +197,7 @@ local theme = lush(function(injected_functions)
     DiagnosticWarn { fg = c.yellow }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default (except Underline)
     DiagnosticInfo { fg = c.white }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default (except Underline)
     DiagnosticHint { fg = c.blue }, -- Used as the base highlight group. Other Diagnostic highlights link to this by default (except Underline)
+    DiagnosticOk { fg = c.green }, -- Success counterpart of the groups above
     -- DiagnosticVirtualTextError { } , -- Used for "Error" diagnostic virtual text.
     -- DiagnosticVirtualTextWarn  { } , -- Used for "Warn" diagnostic virtual text.
     -- DiagnosticVirtualTextInfo  { } , -- Used for "Info" diagnostic virtual text.
@@ -203,6 +206,7 @@ local theme = lush(function(injected_functions)
     DiagnosticUnderlineWarn { gui = "undercurl", sp = c.yellow }, -- Used to underline "Warn" diagnostics.
     DiagnosticUnderlineInfo { gui = "undercurl", sp = c.white }, -- Used to underline "Info" diagnostics.
     DiagnosticUnderlineHint { gui = "undercurl", sp = c.blue }, -- Used to underline "Hint" diagnostics.
+    DiagnosticUnderlineOk { gui = "undercurl", sp = c.green }, -- Used to underline "Ok" diagnostics.
     -- DiagnosticFloatingError    { } , -- Used to color "Error" diagnostic messages in diagnostics float. See |vim.diagnostic.open_float()|
     -- DiagnosticFloatingWarn     { } , -- Used to color "Warn" diagnostic messages in diagnostics float.
     -- DiagnosticFloatingInfo     { } , -- Used to color "Info" diagnostic messages in diagnostics float.
@@ -272,7 +276,7 @@ local theme = lush(function(injected_functions)
     -- sym"@operator"          { }, -- Operator
     -- sym"@keyword"           { }, -- Keyword
     -- sym"@exception"         { }, -- Exception
-    -- sym"@variable"          { }, -- Identifier
+    sym "@variable" { fg = c.fg }, -- Overrides Neovim's off-palette default
     -- sym"@type"              { }, -- Type
     -- sym"@type.definition"   { }, -- Typedef
     -- sym"@storageclass"      { }, -- StorageClass

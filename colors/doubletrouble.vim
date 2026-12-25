@@ -20,9 +20,11 @@ highlight CursorLineNr guifg=#7FC79B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiagnosticError guifg=#E25A6A guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiagnosticHint guifg=#74AAE7 guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiagnosticInfo guifg=#9C9FC9 guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight DiagnosticOk guifg=#7FC79B guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiagnosticUnderlineError guifg=NONE guibg=NONE guisp=#E25A6A blend=NONE gui=undercurl
 highlight DiagnosticUnderlineHint guifg=NONE guibg=NONE guisp=#74AAE7 blend=NONE gui=undercurl
 highlight DiagnosticUnderlineInfo guifg=NONE guibg=NONE guisp=#9C9FC9 blend=NONE gui=undercurl
+highlight DiagnosticUnderlineOk guifg=NONE guibg=NONE guisp=#7FC79B blend=NONE gui=undercurl
 highlight DiagnosticUnderlineWarn guifg=NONE guibg=NONE guisp=#E6A64C blend=NONE gui=undercurl
 highlight DiagnosticWarn guifg=#E6A64C guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight DiffAdd guifg=NONE guibg=#242E28 guisp=NONE blend=NONE gui=NONE
@@ -85,9 +87,13 @@ highlight SpellCap guifg=#74AAE7 guibg=NONE guisp=NONE blend=NONE gui=undercurl
 highlight SpellLocal guifg=#E6A64C guibg=NONE guisp=NONE blend=NONE gui=undercurl
 highlight SpellRare guifg=#D1AF9F guibg=NONE guisp=NONE blend=NONE gui=undercurl
 highlight Statement guifg=#9C9FC9 guibg=NONE guisp=NONE blend=NONE gui=NONE
+highlight! link Delimiter Statement
+highlight! link Operator Statement
 highlight StatusLine guifg=NONE guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight! link TabLineSel StatusLine
+highlight! link WinBar StatusLine
 highlight! link TabLine StatusLineNC
+highlight! link WinBarNC StatusLineNC
 highlight String guifg=#D1AF9F guibg=NONE guisp=NONE blend=NONE gui=NONE
 highlight! link TabLineFill TabLine
 highlight Title guifg=#9C9FC9 guibg=NONE guisp=NONE blend=NONE gui=bold
@@ -104,3 +110,4 @@ highlight User5 guifg=#E0A8E1 guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight User6 guifg=#D1AF9F guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight User7 guifg=#9C9FC9 guibg=#363963 guisp=NONE blend=NONE gui=bold
 highlight Visual guifg=NONE guibg=#4E224F guisp=NONE blend=NONE gui=NONE
+highlight @variable guifg=#B3B5CC guibg=NONE guisp=NONE blend=NONE gui=NONE
